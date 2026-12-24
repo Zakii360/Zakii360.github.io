@@ -1,0 +1,177 @@
+{
+  "generated_at": null,
+  "source": "Initial verified GitHub repository metadata and sites.config.json; workflow refreshes the Pages inventory daily.",
+  "sites": [
+    {
+      "name": "360 Search",
+      "url": "https://360-search.com/",
+      "repo": "360DigitalCo/360",
+      "repo_url": "https://github.com/360DigitalCo/360",
+      "description": "A multi-tool search engine with organized browser and productivity utilities.",
+      "stars": 74,
+      "forks": 2
+    },
+    {
+      "name": "360 Design",
+      "url": "https://design.360-search.com/",
+      "repo": "360DigitalCo/Design",
+      "repo_url": "https://github.com/360DigitalCo/Design",
+      "description": "Design guidelines for 360 and Orbit browser.",
+      "stars": 1,
+      "forks": 0
+    },
+    {
+      "name": "360 Lemon",
+      "url": "https://lemon.360-search.com/",
+      "repo": "360DigitalCo/lemon.360-search.com",
+      "repo_url": "https://github.com/360DigitalCo/lemon.360-search.com",
+      "description": "Lemon sub-site for the 360 ecosystem.",
+      "stars": 0,
+      "forks": 0
+    },
+    {
+      "name": "Thread",
+      "url": "https://zakii360.github.io/Thread/",
+      "repo": "Zakii360/Thread",
+      "repo_url": "https://github.com/Zakii360/Thread",
+      "description": "CSS compiler for weave.web.",
+      "stars": 1,
+      "forks": 0
+    },
+    {
+      "name": "Strawberry",
+      "url": "https://zakii360.github.io/strawberry/",
+      "repo": "Zakii360/strawberry",
+      "repo_url": "https://github.com/Zakii360/strawberry",
+      "description": "",
+      "stars": 0,
+      "forks": 0
+    },
+    {
+      "name": "TTS Online",
+      "url": "https://zakii360.github.io/TTS_Online/",
+      "repo": "Zakii360/TTS_Online",
+      "repo_url": "https://github.com/Zakii360/TTS_Online",
+      "description": "",
+      "stars": 0,
+      "forks": 0
+    },
+    {
+      "name": "The NYC Dream",
+      "url": "https://zakii360.github.io/TheNYCDream/",
+      "repo": "Zakii360/TheNYCDream",
+      "repo_url": "https://github.com/Zakii360/TheNYCDream",
+      "description": "A JavaScript learning project.",
+      "stars": 0,
+      "forks": 0
+    },
+    {
+      "name": "Codequest",
+      "url": "https://zakii360.github.io/Codequest/",
+      "repo": "Zakii360/Codequest",
+      "repo_url": "https://github.com/Zakii360/Codequest",
+      "description": "Learn to code the easy way.",
+      "stars": 1,
+      "forks": 0
+    },
+    {
+      "name": "Global Data Explorer",
+      "url": "https://zakii360.github.io/GlobalDataExplorer/",
+      "repo": "Zakii360/GlobalDataExplorer",
+      "repo_url": "https://github.com/Zakii360/GlobalDataExplorer",
+      "description": "",
+      "stars": 0,
+      "forks": 0
+    },
+    {
+      "name": "GitHub Profile Rater",
+      "url": "https://zakii360.github.io/GitHubProfileRater/",
+      "repo": "Zakii360/GitHubProfileRater",
+      "repo_url": "https://github.com/Zakii360/GitHubProfileRater",
+      "description": "",
+      "stars": 0,
+      "forks": 0
+    },
+    {
+      "name": "DebtData",
+      "url": "https://zakii360.github.io/DebtData/",
+      "repo": "Zakii360/DebtData",
+      "repo_url": "https://github.com/Zakii360/DebtData",
+      "description": "A debt counter powered by us-debt-clock.com.",
+      "stars": 0,
+      "forks": 0
+    },
+    {
+      "name": "Weave",
+      "url": "https://zakii360.github.io/Weave/",
+      "repo": "Zakii360/Weave",
+      "repo_url": "https://github.com/Zakii360/Weave",
+      "description": "An open-source project with a goal of making programming simpler.",
+      "stars": 2,
+      "forks": 0
+    },
+    {
+      "name": "GitHub Kingdoms",
+      "url": "https://zakii360.github.io/GitHubKingdoms/",
+      "repo": "Zakii360/GitHubKingdoms",
+      "repo_url": "https://github.com/Zakii360/GitHubKingdoms",
+      "description": "",
+      "stars": 0,
+      "forks": 0
+    },
+    {
+      "name": "Who Is This",
+      "url": "https://zakii360.github.io/WhoISThis/",
+      "repo": "Zakii360/WhoISThis",
+      "repo_url": "https://github.com/Zakii360/WhoISThis",
+      "description": "A domain research tool.",
+      "stars": 1,
+      "forks": 0
+    },
+    {
+      "name": "CellScope",
+      "url": "https://zakii360.github.io/CellScope/",
+      "repo": "Zakii360/CellScope",
+      "repo_url": "https://github.com/Zakii360/CellScope",
+      "description": "A phone-number research tool.",
+      "stars": 1,
+      "forks": 0
+    },
+    {
+      "name": "Weave Web",
+      "url": "https://zakii360.github.io/weave.web/",
+      "repo": "Zakii360/weave.web",
+      "repo_url": "https://github.com/Zakii360/weave.web",
+      "description": "A compiler based on Weave and chicken-nuget.",
+      "stars": 1,
+      "forks": 0
+    },
+    {
+      "name": "GitHub Wrapped",
+      "url": "https://zakii360.github.io/GitHubWrapped/",
+      "repo": "Zakii360/GitHubWrapped",
+      "repo_url": "https://github.com/Zakii360/GitHubWrapped",
+      "description": "A GitHub Wrapped project for programmers.",
+      "stars": 0,
+      "forks": 0
+    },
+    {
+      "name": "Current",
+      "url": "https://zakii360.github.io/Current/",
+      "repo": "Zakii360/Current",
+      "repo_url": "https://github.com/Zakii360/Current",
+      "description": "An open-source, end-to-end encrypted messaging service.",
+      "stars": 1,
+      "forks": 0
+    },
+    {
+      "name": "CodeSNS",
+      "url": "https://zakii360.github.io/CodeSNS/",
+      "repo": "Zakii360/CodeSNS",
+      "repo_url": "https://github.com/Zakii360/CodeSNS",
+      "description": "A social network concept for programmers.",
+      "stars": 2,
+      "forks": 1
+    }
+  ]
+}

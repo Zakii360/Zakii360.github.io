@@ -1,0 +1,61 @@
+{
+  "projects": [
+    {
+      "name": "Glide",
+      "category": "Browser extension",
+      "icon": "↗",
+      "description": "A smooth text caret, custom pointer, focus ring, and motion effects for Firefox and Chrome. Runs locally without accounts or analytics.",
+      "repo": "https://github.com/Zakii360/Glide",
+      "install_label": "Firefox Add-ons",
+      "install_url": "https://addons.mozilla.org/en-US/firefox/addon/glide/"
+    },
+    {
+      "name": "WeBlock",
+      "category": "Browser extension",
+      "icon": "◈",
+      "description": "Blocks ads, trackers, and page annoyances, with dedicated YouTube handling and per-site controls.",
+      "repo": "https://github.com/Zakii360/WeBlock",
+      "install_label": "Firefox Add-ons",
+      "install_url": "https://addons.mozilla.org/en-US/firefox/addon/weblockads/"
+    },
+    {
+      "name": "ManyTweaks",
+      "category": "Browser extension",
+      "icon": "⚙",
+      "description": "Per-site appearance controls, dark and light modes, custom fonts, element removal, and QuickTweaks.",
+      "repo": "https://github.com/Zakii360/ManyTweaks",
+      "install_label": "Firefox Add-ons",
+      "install_url": "https://addons.mozilla.org/en-US/firefox/addon/manytweaks/"
+    },
+    {
+      "name": "360",
+      "category": "Search and browser platform",
+      "icon": "◉",
+      "description": "A search engine and browser platform built around independent services and a consistent desktop experience.",
+      "repo": "https://github.com/360DigitalCo/360",
+      "install_label": "Open website",
+      "install_url": "https://360-search.com/"
+    },
+    {
+      "name": "Pupil Renderer",
+      "category": "Browser engine",
+      "icon": "▧",
+      "description": "A custom Rust-based web renderer focused on standards support and independence from Google browser engines.",
+      "repo": "https://github.com/360DigitalCo/Pupil-Renderer"
+    },
+    {
+      "name": "Orbit",
+      "category": "Browser project",
+      "icon": "◎",
+      "description": "A browser project and experimental web platform.",
+      "repo": "https://github.com/Zakii360/Orbit"
+    },
+    {
+      "name": "Weave",
+      "category": "Web platform",
+      "icon": "⌘",
+      "description": "A web project with its own frontend and application structure.",
+      "repo": "https://github.com/Zakii360/Weave"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "accounts": [
+    { "login": "Zakii360", "type": "user" },
+    { "login": "360DigitalCo", "type": "org" }
+  ],
+  "manual_sites": [
+    {
+      "name": "360 Search",
+      "url": "https://360-search.com/",
+      "repo": "360DigitalCo/360",
+      "description": "The 360 search engine and browser ecosystem."
+    },
+    {
+      "name": "360 Design",
+      "url": "https://design.360-search.com/",
+      "repo": "360DigitalCo/Design",
+      "description": "The design system and interface resources for 360."
+    },
+    {
+      "name": "360 Lemon",
+      "url": "https://lemon.360-search.com/",
+      "repo": "360DigitalCo/lemon.360-search.com",
+      "description": "The Lemon sub-site."
+    },
+    { "name": "Thread", "url": "https://zakii360.github.io/Thread/", "repo": "Zakii360/Thread" },
+    { "name": "Strawberry", "url": "https://zakii360.github.io/strawberry/", "repo": "Zakii360/strawberry" },
+    { "name": "TTS Online", "url": "https://zakii360.github.io/TTS_Online/", "repo": "Zakii360/TTS_Online" },
+    { "name": "The NYC Dream", "url": "https://zakii360.github.io/TheNYCDream/", "repo": "Zakii360/TheNYCDream" },
+    { "name": "Codequest", "url": "https://zakii360.github.io/Codequest/", "repo": "Zakii360/Codequest" },
+    { "name": "Global Data Explorer", "url": "https://zakii360.github.io/GlobalDataExplorer/", "repo": "Zakii360/GlobalDataExplorer" },
+    { "name": "GitHub Profile Rater", "url": "https://zakii360.github.io/GitHubProfileRater/", "repo": "Zakii360/GitHubProfileRater" },
+    { "name": "DebtData", "url": "https://zakii360.github.io/DebtData/", "repo": "Zakii360/DebtData" },
+    { "name": "Weave", "url": "https://zakii360.github.io/Weave/", "repo": "Zakii360/Weave" },
+    { "name": "GitHub Kingdoms", "url": "https://zakii360.github.io/GitHubKingdoms/", "repo": "Zakii360/GitHubKingdoms" },
+    { "name": "Who Is This", "url": "https://zakii360.github.io/WhoISThis/", "repo": "Zakii360/WhoISThis" },
+    { "name": "CellScope", "url": "https://zakii360.github.io/CellScope/", "repo": "Zakii360/CellScope" },
+    { "name": "Weave Web", "url": "https://zakii360.github.io/weave.web/", "repo": "Zakii360/weave.web" },
+    { "name": "GitHub Wrapped", "url": "https://zakii360.github.io/GitHubWrapped/", "repo": "Zakii360/GitHubWrapped" },
+    { "name": "Current", "url": "https://zakii360.github.io/Current/", "repo": "Zakii360/Current" },
+    { "name": "CodeSNS", "url": "https://zakii360.github.io/CodeSNS/", "repo": "Zakii360/CodeSNS" }
+  ]
+}
